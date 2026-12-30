@@ -2,12 +2,7 @@ type = "about"
 title = "About"
 
 [profile]
-research_interests = [
-  "Computational physics",
-  "Numerical analysis",
-  "Open quantum systems",
-  "Statistical mechanics"
-]
+research_interests = ["Computer Vision", "Image Super-Resolution & Restoration", "Vision-Language-Action (VLA) Learning", "Microscopy Image Analysis"]
 
 # The home page is made of sections, in this order. To remove one, delete its block.
 [[sections]]
@@ -22,19 +17,22 @@ type = "publications"
 title = "Selected Publications"
 filter = "selected"
 limit = 5
+short_venues = false
+
+[[sections]]
+id = "timeline"
+type = "timeline"
+title = "Education"
+items = [
+  { title = "University of Liverpool", subtitle = "Master", date = "2025 – Present", place = "Suzhou, Jingsu Province" },
+  { title = "Yangtze University", subtitle = "Bachelor", date = "2021 – 2025", place = "Jingzhou, Hubei Province" },
+]
 
 [[sections]]
 id = "news"
 type = "list"
 title = "News"
 source = "news.toml"
-
-# The newest posts of the blog
-[[sections]]
-id = "posts"
-type = "posts"
-title = "From the blog"
-limit = 2
 
 # There are also cards, timelines, galleries, buttons, maps and videos. All of them work on every page:
 # https://github.com/xyjoey/PRISM/wiki/Pages-and-sections
